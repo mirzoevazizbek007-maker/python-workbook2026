@@ -1,0 +1,5 @@
+# Never put the bot token on GitHub: anyone who has it controls your bot.
+token.txt
+data/
+__pycache__/
+.venv/
